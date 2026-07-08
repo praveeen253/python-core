@@ -1,3 +1,6 @@
+#  decorator is a function that takes another function as input, adds some extra behaviour to it, and 
+# returns a new (enhanced) function — WITHOUT changing the original function's code. 
+
 def dec(func):
     def inner(n):
         print("Starting this Function")
